@@ -1,0 +1,8 @@
+# Tema escuro do painel, coerente com a paleta definida no CSS do app.
+# Corrige a barra superior branca, os rótulos escuros e o selectbox claro.
+[theme]
+base = "dark"
+primaryColor = "#7dd3fc"
+backgroundColor = "#111418"
+secondaryBackgroundColor = "#1c2027"
+textColor = "#f1f5f9"
